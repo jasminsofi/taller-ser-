@@ -68,3 +68,13 @@ Cambiaré mi forma de comunicarme hablando en un lenguaje sencillo y claro. Con 
 ### ¿Cómo lo apliqué?
 * RTA: me enfrente a un bloqueo técnico o a un fallo inesperado en producción durante mi etapa productiva, manteniendo la calma y coordinando soluciones claras con mis compañeros.
 
+# Inteligencia emocional
+
+* Hoy descubrí que... 
+la frustración ante los errores de código o los plazos ajustados puede nublar mi criterio si no hago una pausa para reconocer lo que siento.
+
+* Cuando me enfrento a una situación difícil,normalmente... 
+tiendo a bloquearme o a querer resolver todo solo y de inmediato bajo presión, lo que aumenta mi nivel de estrés.
+
+* A partir de hoy me comprometo a... 
+tomarme cinco minutos para respirar, analizar el problema con cabeza fría y pedir ayuda o retroalimentación a tiempo cuando lo necesite.
