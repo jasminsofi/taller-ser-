@@ -78,3 +78,9 @@ tiendo a bloquearme o a querer resolver todo solo y de inmediato bajo presión, 
 
 * A partir de hoy me comprometo a... 
 tomarme cinco minutos para respirar, analizar el problema con cabeza fría y pedir ayuda o retroalimentación a tiempo cuando lo necesite.
+
+# Mi versión profesional
+
+* En los próximos 3 meses aprenderé: una tecnología o herramienta clave para el desarrollo moderno (como TypeScript, Docker o pruebas automatizadas) para fortalecer mi perfil profesional.
+
+* Lo haré así: dedicando 1 hora diaria de práctica constante, construyendo un proyecto real desde cero y documentando mis avances en mi repositorio personal.
