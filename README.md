@@ -60,4 +60,11 @@ Cambiaré mi forma de comunicarme hablando en un lenguaje sencillo y claro. Con 
 ### ¿A qué me comprometo?
 * RTA: Me comprometo a ponerme siempre en el lugar del cliente y de mis compañeros cuando hable de un proyecto, explicando las cosas con paciencia, claridad y honestidad para asegurarme de que todos me entiendan sin importar si saben de programación o no.
 
+# Resolución de problemas
+
+### ¿Qué aprendí?
+* RTA: la mejor forma de resolver un problema en equipo es dividirlo en partes pequeñas, escuchar las ideas de todos sin juzgar y priorizar la causa raíz antes de buscar culpables.
+
+### ¿Cómo lo apliqué?
+* RTA: me enfrente a un bloqueo técnico o a un fallo inesperado en producción durante mi etapa productiva, manteniendo la calma y coordinando soluciones claras con mis compañeros.
 
