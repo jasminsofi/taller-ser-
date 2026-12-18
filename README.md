@@ -60,7 +60,7 @@ Cambiaré mi forma de comunicarme hablando en un lenguaje sencillo y claro. Con 
 ### ¿A qué me comprometo?
 * RTA: Me comprometo a ponerme siempre en el lugar del cliente y de mis compañeros cuando hable de un proyecto, explicando las cosas con paciencia, claridad y honestidad para asegurarme de que todos me entiendan sin importar si saben de programación o no.
 
-# Resolución de problemas
+# 🧩🐛🛠️ RESOLUCION DE POBLEMAS 
 
 ### ¿Qué aprendí?
 * RTA: la mejor forma de resolver un problema en equipo es dividirlo en partes pequeñas, escuchar las ideas de todos sin juzgar y priorizar la causa raíz antes de buscar culpables.
@@ -68,7 +68,7 @@ Cambiaré mi forma de comunicarme hablando en un lenguaje sencillo y claro. Con 
 ### ¿Cómo lo apliqué?
 * RTA: me enfrente a un bloqueo técnico o a un fallo inesperado en producción durante mi etapa productiva, manteniendo la calma y coordinando soluciones claras con mis compañeros.
 
-# Inteligencia emocional
+# 🧠🧘‍♀️🤝 INTELIGENCIA EMOCIONAL 
 
 * Hoy descubrí que... 
 la frustración ante los errores de código o los plazos ajustados puede nublar mi criterio si no hago una pausa para reconocer lo que siento.
@@ -79,7 +79,7 @@ tiendo a bloquearme o a querer resolver todo solo y de inmediato bajo presión, 
 * A partir de hoy me comprometo a... 
 tomarme cinco minutos para respirar, analizar el problema con cabeza fría y pedir ayuda o retroalimentación a tiempo cuando lo necesite.
 
-# Mi versión profesional
+# 🚀💻📈 MI VERSION PROFESIONAL
 
 * En los próximos 3 meses aprenderé: una tecnología o herramienta clave para el desarrollo moderno (como TypeScript, Docker o pruebas automatizadas) para fortalecer mi perfil profesional.
 
